@@ -1,0 +1,18 @@
+name: validate
+
+on:
+  pull_request:
+    paths:
+      - tag-mappings.json
+      - tag-mappings.schema.json
+      - .github/workflows/validate.yml
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Validate tag mappings
+        run: npx --yes ajv-cli@latest validate --spec=draft2020 -s tag-mappings.schema.json -d tag-mappings.json

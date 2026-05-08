@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://honeycomb.io/schemas/ews-cwmetrics-tag-mappings.json",
+  "title": "EWS CloudWatch Metrics Enrichment Lambda Tag Mappings",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["unmapped_tag_prefix"],
+  "properties": {
+    "canonical_mappings": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "unmapped_tag_prefix": {
+      "type": "string",
+      "minLength": 1
+    },
+    "static_attributes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

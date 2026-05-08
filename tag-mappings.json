@@ -1,0 +1,13 @@
+{
+  "canonical_mappings": {
+    "pillar": "ews.pillar",
+    "environment": "deployment.environment",
+    "team": "ews.team",
+    "cost_center": "ews.cost_center"
+  },
+  "unmapped_tag_prefix": "aws.tag.",
+  "static_attributes": {
+    "telemetry.source": "cloudwatch",
+    "telemetry.pipeline": "paze-cwmetrics-lambda"
+  }
+}

@@ -2,7 +2,7 @@
   "canonical_mappings": {
     "pillar": "ews.pillar",
     "environment": "deployment.environment",
-    "team": "ews.team",
+    "team": "ews.team_gha",
     "cost_center": "ews.cost_center"
   },
   "unmapped_tag_prefix": "aws.tag.",
